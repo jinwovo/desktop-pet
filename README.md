@@ -108,7 +108,7 @@ In Settings, open **Focus timer** (`집중 타이머`):
 3. **Restart** (`다시 시작`) starts the current session over. **Stop** (`종료`) ends it without a completion alert.
 4. When focus finishes, start the 5-minute break explicitly. When the break finishes, start a new focus session when ready.
 
-Use the minute fields and **시간 적용** to change durations. Changes preserve an active/paused countdown and apply on the next start or explicit restart. The timer does not automatically chain sessions or restore an active countdown after the app closes. Its completion uses the same local notification inbox, hidden-pet rules, and Do not disturb setting. Tray controls are also available.
+Use the minute fields and **Apply time** (`시간 적용`) to change durations. Changes preserve an active/paused countdown and apply on the next start or explicit restart. The timer does not automatically chain sessions or restore an active countdown after the app closes. Its completion uses the same local notification inbox, hidden-pet rules, and Do not disturb setting. Tray controls are also available.
 
 **1.4.0:** **Add 5 min** in Settings or the tray/pet menu extends only the current running or paused focus/break session. Pause state and default durations stay unchanged; Restart uses the configured default again. An expired session completes once and cannot be revived by a late click. Total active time is capped at 24 hours per session.
 
